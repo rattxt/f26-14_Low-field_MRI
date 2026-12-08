@@ -2,13 +2,13 @@
 This repo consists of the following directories:
 
 Updated Final Problem Analysis
-- Objective
-- Requirements (This is an updated Requirements Specification document for the final deliverable)
+- Objective statement
+- Requirements Specification Document
 
 Updated Final Detailed Design
-- Detailed design documentation (This is an updated version of your Detailed Design Document for the final deliverable)
+- Detailed Design Document
 - Specifications
-- Test Cases to verify that build specifications meet documented requirements (These should be part of the updated DDD)
+- Test Cases to verify that build specifications meet documented requirements
 
 Build & Test
 - Project status/results
@@ -18,7 +18,7 @@ Build & Test
 Final Project Assessment (new document)
 - Overall Project Performance
 - Customer Satisfaction
-- Deliverable status – Final disposition of documentation and code (if applicable).
+- Deliverable status – Final disposition of documentation and code
 - Challenges/Issues
 - Schedule and Cost Status
 - Lessons Learned
@@ -27,3 +27,6 @@ Appendices
 - source files for the code
 - STLs and Gerber files
 - further documentation on technical project details & subsystems
+
+Images
+- images used for README descriptions/documentation purposes
