@@ -48,6 +48,7 @@ Above is the result of a gradient test on SDRLab & OCRA1, across the x, y, and z
 Above is the result of a RF Larmor frequency excitation pulse test on the SDRLab. The oscilloscope was connected to the TX0 output of the SDRLab, set to capture when the bench_rf_pulses.seq file was run. The pulses were spaced exactly 10ms apart as defined in the sequence file, and when zoomed into a pulse, the frequency measurement was at 2.083MHz---a 0.81% difference from the 2.1MHz requirement. This test demonstrates the software pipeline's ability to correctly command RF transmissions from the SDRLab, and the SDRLab's ability to generate a pulse at the required Larmor frequency.
 
 ### Test 08: Image Reconstruction
+Using open-source test data, we ran through the image reconstruction code and confirmed we can pass ISMRMRD data through MRPro and produce an image and perform post-processing actions such as filtering.  We were unable to confirm receiving and using Rx data from the MRI. 
 
 ## Key Accomplishments
 * Sharply reduced the cost for a minimum-working low-field MRI. Our system costs around $6,300, whereas OSII's system costs $22,000.
