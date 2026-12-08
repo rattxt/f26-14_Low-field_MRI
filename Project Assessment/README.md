@@ -1,16 +1,22 @@
 ## Overall Project Performance
+Overall, the team performed well, taking on a large scope of work over the 2026 academic year.
 
+Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo.
 
 ## Customer Satisfaction
-satisfied with the progress, looking forward to project completion.
+The customer, Dr. Manteghi, has reported that satisfied with the progress this initial team has made, and looking forward to project completion in future semesters.
 
 ## Deliverable status – Final disposition of documentation and code (if applicable).
-
+All the final disposition of documentation and code can be found in the Appendices folder. All physical materials were handed off to Dr. Manteghi on 12/08/2026, and found a place in his lab on the 6th floor of Whittemore Hall.
 
 ## Challenges/Issues
-Magnets
+Due to export restrictions on rare-earth magnets from China, the large quantity of magnets the team required for a low-cost implementation of the project were unable to be sourced for a long time. The team originally planned to order these magnets over the summer between their semesters, but since budgeting and funding is controlled by the project mentor and customer, a final decision was unable to be reached over the summer. The concern in being able to obtain the specific 12mm magnets also sparked conversations in substituting more common 1/2 inch magnets, which delayed the construction of the magnet array frames and redesign work, which were also originally planned to be milled over the summer.
 
 ## Schedule and Cost Status
-magnets arrived.
+The 12mm cubic magnets arrived in Blacksburg, 12/08/26.
+
+Some materials remain to be ordered, such as ______________.
+
+If the customer wishes to switch to using polyprophelyne for the rings from MDF, ___________________.
 
 ## Lessons Learned
