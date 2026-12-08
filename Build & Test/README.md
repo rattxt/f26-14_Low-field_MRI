@@ -53,7 +53,7 @@ Using open-source test data, we ran through the image reconstruction code and co
 ## Key Accomplishments
 * Sharply reduced the cost for a minimum-working low-field MRI. Our system costs around $6,300, whereas OSII's system costs $22,000.
 * Design innovations upon the OSII design: ring redesign, MaRCpS control console + custom software
-* One ring milled, with _____ number of polycarbonate holds printed.
+* One MDF ring milled with the custom design, with _____ number of polycarbonate holds printed & fitted.
 * Software pipeline: Working control system with SDRLab, image reconstruction code pipeline complete
 * Working electronics boards: OCRA1, ______.
 * Magnets delivered 12/08/2026.
