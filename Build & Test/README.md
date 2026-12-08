@@ -37,7 +37,7 @@ The references sequence files can be found in the Appendices/sdrlab/osii_marcos_
 ![grad_xyz test](../images/grad_xyz_bench_test.png)
 Above is the result of a gradient test on SDRLab & OCRA1, across the x, y, and z channels. This pulse was generated with the bench_tse_1tr_grad_only.seq file, matching the expected output precisely in amplitude and timing. This test illustrates the correct functionality of the OCRA1 board, and also the software pipeline using MaRCoS to command the SDRLab.
 
-![rf_pulse test](../images/rf_pulse_bench_test.png)
+![rf_pulse test](../images/rf_pulse.png)
 ![larmor_freq test](../images/larmor_freq.png)
 Above is the result of a RF Larmor frequency excitation pulse test on the SDRLab. The oscilloscope was connected to the TX0 output of the SDRLab, set to capture when the bench_rf_pulses.seq file was run. The pulses were spaced exactly 10ms apart as defined in the sequence file, and when zoomed into a pulse, the frequency measurement was at 2.083MHz---a 0.81% difference from the 2.1MHz requirement. This test demonstrates the software pipeline's ability to correctly command RF transmissions from the SDRLab, and the SDRLab's ability to generate a pulse at the required Larmor frequency.
 
