@@ -1,7 +1,7 @@
 ## Overall Project Performance
-Overall, the team performed well, launching a technically-challenging project over the 2026 academic year. Even with the large scope of the project, the team was able to make design plans and innovations for the entire system.
+Overall, the team performed well, launching a technically-challenging project over the 2026 academic year. Even with the large scope of the project, the team was able to make design plans and innovations for the entire system.  Plans have been made so that Dr. Manteghi's graduate student can easily build from what we were able to complete and finish the MRI. 
 
-Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo, speaking to the acheivements of the completed work.
+Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo, speaking to the achievements of the completed work.
 
 ## Customer Satisfaction
 The customer, Dr. Manteghi, has reported that satisfied with the progress this initial team has made, and looking forward to project completion in future semesters.
