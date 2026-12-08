@@ -28,11 +28,13 @@ The project is currently in a state where the design work has been completed, bu
 ## Test results and analysis
 **Completed Test Cases**: 02, 06, 07
 
-**Test 02**: TODO
+### Test 02: Gradient System Functionality
+TODO
 
-**Test 06**: TODO
+### Test 06: Frame
+TODO
 
-**Test 07**:
+### Test 07: Control Unit
 The referenced sequence files can be found in the Appendices/sdrlab/osii_marcos_tse/seq directory.
 
 ![grad_xyz test](../images/grad_xyz_bench_test.png)
