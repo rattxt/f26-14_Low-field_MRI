@@ -11,6 +11,6 @@
 
 
 ## Schedule and Cost Status
-
+magnets?
 
 ## Lessons Learned

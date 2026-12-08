@@ -25,6 +25,6 @@ Also switch the branches for the following repos:
 * marga_pulseq
 
 ## Running sequences
-explain the osii_marcos_tse code pack & how it interfaces with premade OSII system(Nexus) to be MaRCoS-compatible.
+The osii_marcos_tse code package is custom written software by the F26-14 MDE Team, to run [pre-written OSII One 3D TSE mapping sequences](https://zenodo.org/records/21807140) in our MaRCoS + RedPitaya SDRLab 122-16 build. The pre-written .seq files OSII used were written for the Nexus Console, a more advanced and expensive console system.
 
-## Image Reconstruction
+The code package can be used to translate Nexus-console .seq files, simulate expected outputs of sequences, and run bench tests on system hardware.
