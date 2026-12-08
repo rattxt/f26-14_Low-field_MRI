@@ -1,7 +1,7 @@
 Reference the Requirements Specification & Detailed Design document for the test cases & requirements.
 
 ## Project status/results
-The project is currently in a state where _________.
+The project is currently in a state where the design work has been completed, but due to delays in the magnet order, structural components dependent on the magnet/magnetic field were unable to be built/tested. The magnet array structure is largely incomplete, except for one milled ring. All electronics have been tested & validated except for the ________ boards. The gradient and RF coils _____________. The control software is complete, while the image reconstruction software pipeline is complete except for an npz -> h5 file conversion. With incomplete work across subsystems, much system integration work & testing remains. All the planned designs are documented.
 
 **Met Requirements**:
 * FUN-3, FUN-4, FUN-5
@@ -33,18 +33,22 @@ The project is currently in a state where _________.
 **Test 06**: TODO
 
 **Test 07**:
-The references sequence files can be found in the Appendices/sdrlab/osii_marcos_tse/seq directory.
+The referenced sequence files can be found in the Appendices/sdrlab/osii_marcos_tse/seq directory.
+
 ![grad_xyz test](../images/grad_xyz_bench_test.png)
+
 Above is the result of a gradient test on SDRLab & OCRA1, across the x, y, and z channels. This pulse was generated with the bench_tse_1tr_grad_only.seq file, matching the expected output precisely in amplitude and timing. This test illustrates the correct functionality of the OCRA1 board, and also the software pipeline using MaRCoS to command the SDRLab.
 
 ![rf_pulse test](../images/rf_pulse.png)
+
 ![larmor_freq test](../images/larmor_freq.png)
+
 Above is the result of a RF Larmor frequency excitation pulse test on the SDRLab. The oscilloscope was connected to the TX0 output of the SDRLab, set to capture when the bench_rf_pulses.seq file was run. The pulses were spaced exactly 10ms apart as defined in the sequence file, and when zoomed into a pulse, the frequency measurement was at 2.083MHz---a 0.81% difference from the 2.1MHz requirement. This test demonstrates the software pipeline's ability to correctly command RF transmissions from the SDRLab, and the SDRLab's ability to generate a pulse at the required Larmor frequency.
 
 ## Key Accomplishments
 * Sharply reduced the cost for a minimum-working low-field MRI. Our system costs around $6,300, whereas OSII's system costs $22,000.
-* Design innovations upon the OSII design
-* Software pipeline: Working control system, image reconstruction
+* Design innovations upon the OSII design: ring redesign, MaRCpS control console + custom software
+* One ring milled, with _____ number of polycarbonate holds printed.
+* Software pipeline: Working control system with SDRLab, image reconstruction code pipeline complete
 * Working electronics boards: OCRA1, ______.
-* One ring milled, x number of PC holds printed
-* Magnets delivered.
+* Magnets delivered 12/08/2026.
