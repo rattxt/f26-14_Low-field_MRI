@@ -1,7 +1,7 @@
 ## Overall Project Performance
-Overall, the team performed well, taking on a large scope of work over the 2026 academic year.
+Overall, the team performed well, launching a technically-challenging project over the 2026 academic year. Even with the large scope of the project, the team was able to make design plans and innovations for the entire system.
 
-Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo.
+Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo, speaking to the acheivements of the completed work.
 
 ## Customer Satisfaction
 The customer, Dr. Manteghi, has reported that satisfied with the progress this initial team has made, and looking forward to project completion in future semesters.
@@ -13,10 +13,15 @@ All the final disposition of documentation and code can be found in the Appendic
 Due to export restrictions on rare-earth magnets from China, the large quantity of magnets the team required for a low-cost implementation of the project were unable to be sourced for a long time. The team originally planned to order these magnets over the summer between their semesters, but since budgeting and funding is controlled by the project mentor and customer, a final decision was unable to be reached over the summer. The concern in being able to obtain the specific 12mm magnets also sparked conversations in substituting more common 1/2 inch magnets, which delayed the construction of the magnet array frames and redesign work, which were also originally planned to be milled over the summer.
 
 ## Schedule and Cost Status
+The team's current spending amounts to ________.
+
+insert BOM here?
+
 The 12mm cubic magnets arrived in Blacksburg, 12/08/26.
 
-Some materials remain to be ordered, such as ______________.
+Some materials remain to be ordered, such as brass rods to hold the rings together, the power supplies, batteries, ______________.
 
 If the customer wishes to switch to using polyprophelyne for the rings from MDF, ___________________.
 
 ## Lessons Learned
+* 
