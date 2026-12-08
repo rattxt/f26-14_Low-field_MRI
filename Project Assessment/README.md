@@ -13,15 +13,11 @@ All the final disposition of documentation and code can be found in the Appendic
 Due to export restrictions on rare-earth magnets from China, the large quantity of magnets the team required for a low-cost implementation of the project were unable to be sourced for a long time. The team originally planned to order these magnets over the summer between their semesters, but since budgeting and funding is controlled by the project mentor and customer, a final decision was unable to be reached over the summer. The concern in being able to obtain the specific 12mm magnets also sparked conversations in substituting more common 1/2 inch magnets, which delayed the construction of the magnet array frames and redesign work, which were also originally planned to be milled over the summer.
 
 ## Schedule and Cost Status
-The team's current spending amounts to ________.
+The team's current spending amounts to $6,300.
 
-insert BOM here?
-
-The 12mm cubic magnets arrived in Blacksburg, 12/08/26.
+This does not include the cost of things purchased after expo, including the 12mm cubic magnets and polypropylene ordered by Dr. Manteghi for future work, both of which have arrived in Blacksburg on 12/08/26.   
 
 Some materials remain to be ordered, such as brass rods to hold the rings together, the power supplies, batteries, ______________.
 
-If the customer wishes to switch to using polyprophelyne for the rings from MDF, ___________________.
-
 ## Lessons Learned
-* 
+* Projects can have unpredictable changes and sometimes, things are out of our hands and cannot be fixed, such as the case with the magnets.  
