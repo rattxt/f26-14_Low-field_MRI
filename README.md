@@ -26,3 +26,4 @@ Final Project Assessment (new document)
 Appendices
 - source files for the code
 - STLs and Gerber files
+- further documentation on technical project details & subsystems
