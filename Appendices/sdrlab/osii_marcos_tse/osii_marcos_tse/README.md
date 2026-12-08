@@ -37,7 +37,7 @@ osii_marcos_tse/
 ./osii.sh check                             # prove the TSE conversion is equivalent
 ./osii.sh plot seq/bench_tse_1tr.seq        # waveform PNG + timing table, no hardware
 ./osii.sh compile                           # full MaRCoS compile offline, no hardware
-# SDRLab: ssh root@<ip> /root/marcos/start_marcos.sh   (see docs/SETUP.md)
+# SDRLab: ssh root@<ip> /root/start_marcos.sh   (see docs/SETUP.md)
 ./osii.sh run seq/bench_rf_pulses.seq       # first hardware test
 ./osii.sh run                               # full TSE (550 s), data -> data/*.npz
 ./osii.sh view                              # quick look at the newest data file

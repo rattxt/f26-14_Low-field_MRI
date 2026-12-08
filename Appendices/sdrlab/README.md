@@ -25,6 +25,15 @@ Also switch the branches for the following repos:
 * marga_pulseq
 
 ## Running sequences
-The osii_marcos_tse code package is custom written software by the F26-14 MDE Team, to run [pre-written OSII One 3D TSE mapping sequences](https://zenodo.org/records/21807140) in our MaRCoS + RedPitaya SDRLab 122-16 build. The pre-written .seq files OSII used were written for the Nexus Console, a more advanced and expensive console system.
+**SDRLab + PC Hardware Setup**
+* SDRLab connected to 5V power supply, ethernet -> PC
+* PC should run code on wsl, with a terminal sshed into the SDRLab (`ssh root@`)
+  * in the root dir of the SDRLab, run `./start_marcos.sh`, which installs the MaRCoS FPGA image and starts the MaRCoS server.
+  * `Ctrl + C` to stop running the MaRCoS server on the SDRLab.
+  * `poweroff` to safely shutdown the SDRLab. Wait until the red LED stops blinking to unplug power.
+
+The osii_marcos_tse code package is custom written software by the F26-14 MDE Team, to run [pre-written OSII One 3D TSE mapping sequences](https://zenodo.org/records/21807140) in our MaRCoS + RedPitaya SDRLab 122-16 build. It is meant to be run on the PC. The pre-written .seq files OSII used were written for the Nexus Console, a more advanced and expensive console system.
 
 The code package can be used to translate Nexus-console .seq files, simulate expected outputs of sequences, and run bench tests on system hardware.
+
+The code package contains software to setup on the SDRLab itself as well, but 
