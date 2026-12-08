@@ -1,5 +1,0 @@
-time_us,channel,level,detail
-2000.000,rx0_en,HIGH,
-2000.000,rx_gate,HIGH,
-2256.250,rx0_en,LOW,
-2256.250,rx_gate,LOW,
