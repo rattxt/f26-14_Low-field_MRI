@@ -1,0 +1,8 @@
+Improve upon an open-source low-field Magnetic Resonance Imaging(MRI)
+design to make medical imaging more accessible through a lower-cost,
+reliable, and innovative prototype. Design, build, and test a permanent-
+magnet MRI system capable of producing images while addressing challenges
+in magnetic field uniformity, hardware reliability, and image quality. The
+completed prototype will be inherited by Virginia Tech’s Electrical and
+Computer Engineering department to support continued research and
+development in accessible MRI technology.
