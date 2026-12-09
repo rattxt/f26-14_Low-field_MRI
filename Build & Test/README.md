@@ -32,7 +32,7 @@ The project is currently in a state where the design work has been completed, bu
 Pending heatsink plan for full testing and biasing. Biasing depends on supply current, so final plan needs to be made for power supplies before too much time is spent tuning. Batteries are perfectly linear but bulky and needs recharging. Switching power supplies have noise that could affect the ultra-precise signal, but can handle high currents indefinitely. Amplifier has lots of filtering so it should be a non issue. Short circuit test and initial biasing experiments done.
 
 ### Test 06: Frame
-TODO
+To test the tolerance of the milling capabilities a scaled down version of the ring was created first to meet the .05mm tolerance. We needed to meet this tolerance, so the sleeves would fit snugly, and the pockets were milled in the correct position. The test ring was successful; this allowed us to confidently mill an entire ring knowing it will be milled to the correct tolerances. After the full ring was milled, we press fit the polycarbonate sleeves into the pockets. The sleeves fitting first try was a result of the successful testing done earlier. 
 
 ### Test 07: Control Unit
 The referenced sequence files can be found in the Appendices/sdrlab/osii_marcos_tse/seq directory.
