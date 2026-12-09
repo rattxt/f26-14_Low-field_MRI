@@ -1,7 +1,7 @@
 Reference the Requirements Specification & Detailed Design document for the test cases & requirements.
 
 ## Project status/results
-The project is currently in a state where the design work has been completed, but due to delays in the magnet order, structural components dependent on the magnet/magnetic field were unable to be built/tested. The magnet array structure is largely incomplete, except for one milled ring. All electronics have been tested & validated except for the ________ boards. The gradient and RF coils _____________. The control software is complete, while the image reconstruction software pipeline is complete except for an npz -> h5 file conversion. With incomplete work across subsystems, much system integration work & testing remains. All the planned designs are documented.
+The project is currently in a state where the design work has been completed, but due to delays in the magnet order, structural components dependent on the magnet/magnetic field were unable to be built/tested. The magnet array structure is largely incomplete, except for one milled ring. The OCRA1 board has been tested & validated. The Gradient Amplifier and T/R Switch are ready for immediate testing. The RF Amplifier requires more power components, matching capacitors, and a safety plan. The RF coil has been wound with its board soldered, the gradient coil is awaiting construction. The control software is complete, while the image reconstruction software pipeline is complete except for an npz -> h5 file conversion. With incomplete work across subsystems, much system integration work & testing remains. All the planned designs are documented.
 
 **Met Requirements**:
 * FUN-3, FUN-4, FUN-5
@@ -53,7 +53,7 @@ Using open-source test data, we ran through the image reconstruction code and co
 ## Key Accomplishments
 * Sharply reduced the cost for a minimum-working low-field MRI. Our system costs around $6,300, whereas OSII's system costs $22,000.
 * Design innovations upon the OSII design: ring redesign, MaRCpS control console + custom software
-* One MDF ring milled with the custom design, with _____ number of polycarbonate holds printed & fitted.
+* One MDF ring milled with the custom design, with polycarbonate holds printed & fitted.
 * Software pipeline: Working control system with SDRLab, image reconstruction code pipeline complete
-* Working electronics boards: OCRA1, ______.
+* Fully constructed electronics boards: OCRA1, GA2, T/R Switch, RF Amplifier, Gradient Filter.
 * Magnets delivered 12/08/2026.
