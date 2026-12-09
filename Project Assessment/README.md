@@ -4,7 +4,7 @@ Overall, the team performed well, launching a technically-challenging project ov
 Although ending the project without a complete product, the team won Best in Track at the MDE Fall 2026 Expo, speaking to the achievements of the completed work.
 
 ## Customer Satisfaction
-The customer, Dr. Manteghi, has reported that satisfied with the progress this initial team has made, and looking forward to project completion in future semesters.
+The customer, Dr. Manteghi, has reported that he is satisfied with the progress this initial team has made, and looking forward to project completion in future semesters.
 
 ## Deliverable status – Final disposition of documentation and code (if applicable).
 All the final disposition of documentation and code can be found in the Appendices folder. All physical materials were handed off to Dr. Manteghi on 12/08/2026, and found a place in his lab on the 6th floor of Whittemore Hall.
