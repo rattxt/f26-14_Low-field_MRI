@@ -29,7 +29,7 @@ The project is currently in a state where the design work has been completed, bu
 **Completed Test Cases**: 02, 06, 07, 08
 
 ### Test 02: Gradient System Functionality
-TODO
+Pending heatsink plan for full testing and biasing. Biasing depends on supply current, so final plan needs to be made for power supplies before too much time is spent tuning. Batteries are perfectly linear but bulky and needs recharging. Switching power supplies have noise that could affect the ultra-precise signal, but can handle high currents indefinitely. Amplifier has lots of filtering so it should be a non issue. Short circuit test and initial biasing experiments done.
 
 ### Test 06: Frame
 TODO
