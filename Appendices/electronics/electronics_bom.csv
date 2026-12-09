@@ -1,0 +1,122 @@
+Source_PO,Subsystem,Category,MPN,Distributor_PN,Description,Qty,Unit_Price_USD,Extended_Price_USD
+Mouser PO,OCRA1,IC / Semiconductor,AD5781BRUZ,84-AD5781BRUZ,"18-bit Precision DAC, TSSOP-20",1,70.45,70.45
+Mouser PO,OCRA1,Power Module,DFR0571,426-DFR0571,5V 3A DC-DC Buck Power Module (DFRobot),2,3.13,6.26
+Mouser PO,GA2 Gradient Amp,Transistor / Diode,50A02CH-TL-E,863-50A02CH-TL-E,PNP Transistor 50V 0.5A 690MHz CPH3,100,0.26,25.5
+Mouser PO,GA2 Gradient Amp,Transistor / Diode,50C02CH-TL-E,863-50C02CH-TL-E,NPN Transistor 50V 0.5A 500MHz CPH3,100,0.26,25.5
+Mouser PO,GA2 Gradient Amp,Transistor / Diode,D45H11,511-D45H11,PNP Power Transistor 80V 10A TO-220,2,1.99,3.98
+Mouser PO,GA2 Gradient Amp,Transistor / Diode,D44H11,511-D44H11,NPN Power Transistor 80V 10A TO-220,2,1.77,3.54
+Mouser PO,GA2 + RFPA (Shared),Power MOSFET / LDMOS,IXTH90P10P,747-IXTH90P10P,P-Ch Power MOSFET 100V 90A TO-247,4,8.81,35.24
+Mouser PO,GA2 Gradient Amp,Resistor / Trimmer,3296W-1-250LF trimmer,652-3296W-1-250LF,25 Ohm 25-Turn Trimmer Potentiometer 0.5W,12,1.71,20.52
+Mouser PO,GA2 Gradient Amp,Resistor / Trimmer,NTCS0805E3103HMT,594-NTCS0805E3103HMT,10 kOhm NTC Thermistor 0805,12,0.42,5.04
+Mouser PO,GA2 Gradient Amp,Resistor / Trimmer,LRMAP2512R01FT4,756-LRMAP2512R01FT4,10 mOhm 3W 1% Current Sense Resistor 2512,10,0.59,5.92
+Mouser PO,GA2 Gradient Amp,Resistor / Trimmer,CRCW0805360RFKEA,71-CRCW0805360RFKEA,360 Ohm 1% Thick Film Resistor 0805,10,0.03,0.28
+Mouser PO,GA2 + RFPA (Shared),Hardware / Fuse,7460307,710-7460307,M4 High-Current PCB Power Bushing (Wurth),11,2.71,29.81
+Mouser PO,GA2 Gradient Amp,Connector / Terminal,1923979,651-1923979,2-Pos 5mm 16A PCB Header w/ Flange (Phoenix),3,2.76,8.28
+Mouser PO,GA2 Gradient Amp,Connector / Terminal,1912074,651-1912074,2-Pos 5mm 16A Pluggable Screw Terminal (Phoenix),3,2.35,7.05
+Mouser PO,GA2 Gradient Amp,Capacitor,KAM21KR71H105KU,581-KAM21KR71H105KU,1 uF 50V X7R Ceramic Cap 0805 (08055C105K4T2A),10,0.21,2.09
+Mouser PO,Gradient Filter,Capacitor,08051A391J,581-08051A391J,390 pF 100V C0G/NP0 Ceramic Cap 0805,10,0.15,1.53
+Mouser PO,Gradient Filter,Capacitor,C1812C104J1G,80-C1812C104J1G,100 nF 100V C0G/NP0 Ceramic Cap 1812,12,1.1,13.2
+Mouser PO,Gradient Filter,Inductor / Ferrite,7443641500,710-7443641500,15 uH 26A High-Current Power Inductor (WE-HCF),3,9.47,28.41
+Mouser PO,Gradient Filter,Transistor / Diode,M3 diode,637-M3,200V 1A SMA Rectifier Diode (BOM typo),12,0.04,0.53
+Mouser PO,Gradient Filter,Connector / Terminal,220316-G021B01LF,649-220316-G021B01LF,2-Pos 5mm 16A Fixed Screw Terminal Block,6,0.57,3.42
+Mouser PO,Gradient Filter,Resistor / Trimmer,ERJ-P06F22R0V,667-ERJ-P06F22R0V,22 Ohm 0.5W 1% Anti-Surge Resistor 0805,10,0.06,0.64
+Mouser PO,Gradient Filter,Resistor / Trimmer,CRCW2512-200,71-CRCW2512-200,200 Ohm 1W 1% Thick Film Resistor 2512,10,0.23,2.25
+Mouser PO,Gradient Filter,Resistor / Trimmer,35222R2JT,279-35222R2JT,2.2 Ohm 3W 5% Thick Film Resistor 2512,10,0.6,5.97
+Mouser PO,Gradient Filter,Capacitor,C2225X392JGG,80-C2225X392JGG,3.9 nF 2kV C0G/NP0 High-Voltage Cap 2225,3,5.26,15.78
+Mouser PO,RFPA (MRIamp),Capacitor,GCM21BR72A104KA7L,81-GCM21BR72A104KA7L,0.1 uF 100V X7R Ceramic Cap 0805,50,0.08,4
+Mouser PO,RFPA (MRIamp),Capacitor,12103C106KAT2A,581-12103C106KAT2A,10 uF 25V X7R Ceramic Cap 1210,30,0.42,12.51
+Mouser PO,RFPA (MRIamp),Capacitor,CC0805JRNPO9BN100,603-CC805JRNPO9BN100,10 pF 50V C0G/NP0 Ceramic Cap 0805,10,0.04,0.44
+Mouser PO,RFPA (MRIamp),Capacitor,100B5R6BW500XT,581-100B5R6BW500XT,5.6 pF 500V Hi-Q Porcelain RF Cap 1111 (ATC),1,8.96,8.96
+Mouser PO,RFPA (MRIamp),Resistor / Trimmer,35222R2JT,279-35222R2JT,2.2 Ohm 3W 5% Thick Film Resistor 2512,10,0.6,5.97
+Mouser PO,RFPA (MRIamp),Transistor / Diode,BAV99WT1G,863-BAV99WT1G,Dual Switching Diode SOT-323 (BAV99W),10,0.11,1.06
+Mouser PO,RFPA (MRIamp),Transistor / Diode,FDV301N,512-FDV301N,N-Ch Small-Signal MOSFET 25V SOT-23,10,0.1,0.97
+Mouser PO,RFPA (MRIamp),Transistor / Diode,BD139G,863-BD139G,NPN Medium-Power Transistor 80V 1.5A TO-225,2,1.39,2.78
+Mouser PO,RFPA (MRIamp),Inductor / Ferrite,BLM21PG300SN1D,81-BLM21P300S,30 Ohm @ 100MHz Ferrite Bead 0805,10,0.08,0.8
+Mouser PO,RFPA (MRIamp),IC / Semiconductor,AD820ARZ,584-AD820ARZ-R,FET-Input Rail-to-Rail Op-Amp SOIC-8,1,9.99,9.99
+Mouser PO,RFPA (MRIamp),IC / Semiconductor,LM4040CIM3-2.5,700-LM4040CIM3-2.5T,2.5V Precision Voltage Reference SOT-23,2,1.49,2.98
+Mouser PO,RFPA (MRIamp),Inductor / Ferrite,2661102002,623-2661102002,Fair-Rite Material 61 Toroid/Sleeve Core,2,5.74,11.48
+Mouser PO,RFPA (MRIamp),Connector / Terminal,R141426161,501-R141426161,50 Ohm Right-Angle PCB BNC Jack (Radiall),1,6.34,6.34
+Mouser PO,T/R Switch,Capacitor,C0603C104K3R,80-C0603C104K3R,0.1 uF 25V X7R Ceramic Cap 0603,10,0.13,1.3
+Mouser PO,T/R Switch,Capacitor,C1206C106K3PACTU,80-C1206C106K3P,10 uF 25V X5R Ceramic Cap 1206,10,0.32,3.2
+Mouser PO,RF Coil,Capacitor,VJ2525D271JXHQT,77-VJ2525D271JXHQT,270 pF High-Q HV RF Cap 2525 (Vishay),2,7.23,14.46
+Mouser PO,RF Coil,Connector / Terminal,S9111-45R,855-S9111-45R,Sycamore SMT PCB Pin Socket (Harwin),10,0.55,5.46
+Mouser PO,RF Coil,Connector / Terminal,SMA-J-P-H-RA-TH1,200-SMAJPHRATH1,50 Ohm Right-Angle THT SMA Jack,1,3.85,3.85
+Mouser PO,T/R Switch,Connector / Terminal,1725656,651-1725656,2-Pos 2.54mm Screw Terminal Block (Phoenix),1,1.45,1.45
+Mouser PO,T/R Switch,Connector / Terminal,5227661-1,571-5227661-1,50 Ohm Right-Angle PCB BNC Jack (TE),2,6.38,12.76
+Mouser PO,T/R Switch,Connector / Terminal,CONSMA002-L-G,712-CONSMA002-L-G,50 Ohm Right-Angle Non-Mag SMA Jack,2,5.81,11.62
+Mouser PO,T/R Switch,Connector / Terminal,1725685,651-1725685,5-Pos 2.54mm Screw Terminal Block (Phoenix),1,3.57,3.57
+Mouser PO,T/R Switch,IC / Semiconductor,"TLP387(TPL,E",757-TLP387TPLE,Phototransistor Optocoupler SO-4 (Toshiba),10,0.67,6.65
+Mouser PO,T/R Switch,IC / Semiconductor,SN74LVC1G04DBVT,595-SN74LVC1G04DBVT,Single Inverter Gate SOT-23-5,1,0.97,0.97
+Mouser PO,T/R Switch,IC / Semiconductor,LT3092EST#PBF,584-LT3092EST#PBF,200mA Programmable Current Source SOT-223,2,3.81,7.62
+Mouser PO,T/R Switch,Resistor / Trimmer,CRCW12060000Z0EAC,71-CRCW12060000Z0EAC,0 Ohm Jumper Resistor 1206,10,0.03,0.27
+Mouser PO,T/R Switch,Inductor / Ferrite,74279204,710-74279204,600 Ohm @ 100MHz Ferrite Bead 0805,3,0.21,0.63
+Mouser PO,T/R Switch,Transistor / Diode,BAV99LT1G,863-BAV99LT1G,Dual Switching Diode SOT-23 (BAV99),2,0.28,0.56
+Mouser PO,T/R Switch,Inductor / Ferrite,2929SQ-391JEC,994-2929SQ-391JEC,390 nH Air-Core RF Inductor (Coilcraft),2,2.38,4.76
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,ROX3SJ270R,C1368638,270 Ohm 3W Metal Oxide Axial Resistor,4,0.135,0.54
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,FRC1206J221 TS,C2933785,220 Ohm 5% Thick Film Resistor 1206,22,0.005,0.11
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,1206W4F1000T5E,C17901,100 Ohm 1% Thick Film Resistor 1206,10,0.007,0.07
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,RSS 3W 10R J T/B,C3039456,10 Ohm 3W Metal Oxide Axial Resistor,2,0.065,0.13
+JLCPCB PCBA,RFPA (MRIamp),Power MOSFET / LDMOS,BSC340N08NS3 G,C83511,N-Ch MOSFET 80V 23A TDSON-8,2,0.63,1.26
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,BD140-16,C2688703,PNP Medium-Power Transistor 80V 1.5A TO-225,4,0.3275,1.31
+JLCPCB PCBA,RFPA (MRIamp),IC / Semiconductor,AD8017ARZ-REEL7,C578045,Dual High-Output Current-Feedback Op-Amp SOIC-8,2,3.94,7.88
+JLCPCB PCBA,RFPA (MRIamp),Connector / Terminal,640456-6,C86506,6-Pos 2.54mm MTA-100 Header,2,0.3,0.6
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F1200T5E,C17437,120 Ohm 1% Thick Film Resistor 0805,6,0.0083,0.05
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,ROX3SJ10K,C1365951,10 kOhm 3W Metal Oxide Axial Resistor,2,0.19,0.38
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,VJ1111D471KXLAT,C2314698,470 pF 250V+ Hi-Q RF Cap 1111 (Vishay),8,0.6438,5.15
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,08052C102KAT2A,C597318,1 nF 200V X7R Ceramic Cap 0805,10,0.037,0.37
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,CC0805JRNPO0BN271,C107106,270 pF 100V C0G/NP0 Ceramic Cap 0805,20,0.018,0.36
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,FDV301N,C15310,N-Ch Small-Signal MOSFET 25V SOT-23,12,0.0375,0.45
+JLCPCB PCBA,RFPA (MRIamp),IC / Semiconductor,SN74AHCT132D,C2865814,Quad 2-Input NAND Schmitt Trigger SOIC-14,2,0.34,0.68
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F4700T5E,C17710,470 Ohm 1% Thick Film Resistor 0805,10,0.005,0.05
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,0805B472K500NT,C1744,4.7 nF 50V X7R Ceramic Cap 0805,2,0.015,0.03
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F220KT5E,C17521,220 kOhm 1% Thick Film Resistor 0805,24,0.0087,0.21
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,1206W4F1200T5E,C17909,120 Ohm 1% Thick Film Resistor 1206,2,0.005,0.01
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,ES1C,C437841,150V 1A Superfast Recovery Diode SMA,12,0.0117,0.14
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F1002T5E,C17414,10 kOhm 1% Thick Film Resistor 0805,14,0.0036,0.05
+JLCPCB PCBA,RFPA (MRIamp),Hardware / Fuse,0154010.DR,C206921,10A SMD Fuse & Holder (Littelfuse OMNI-BLOK),2,2.36,4.72
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,FRC1210F5100TS,C2999574,510 Ohm 1% Thick Film Resistor 1210,15,0.01,0.15
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,CL21B473KBCNNNC,C53134,47 nF 50V X7R Ceramic Cap 0805,2,0.015,0.03
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,BAV99WT1G,C82078,Dual Switching Diode SOT-323,10,0.047,0.47
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,12103C106KAT2A,C597572,10 uF 25V X7R Ceramic Cap 1210,2,0.75,1.5
+JLCPCB PCBA,RFPA (MRIamp),Connector / Terminal,132134,C3174425,50 Ohm Vertical PCB SMA Jack (Amphenol),4,4.5,18
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F1001T5E,C17513,1 kOhm 1% Thick Film Resistor 0805,2,0.005,0.01
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F1004T5E,C17514,1 MOhm 1% Thick Film Resistor 0805,2,0.005,0.01
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F4701T5E,C17673,4.7 kOhm 1% Thick Film Resistor 0805,8,0.005,0.04
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F390JT5E,C17659,39 Ohm 5% Thick Film Resistor 0805,40,0.0033,0.13
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,25121WJ0472T4E,C33178,4.7 kOhm 1W 5% Thick Film Resistor 2512,10,0.046,0.46
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,RC1210FR-07220RL,C137099,220 Ohm 1% Thick Film Resistor 1210,18,0.0228,0.41
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,CL21B104KCFNNNE,C28233,0.1 uF 100V X7R Ceramic Cap 0805,44,0.0407,1.79
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,3266W-1-103LF,C462144,10 kOhm 12-Turn Trimmer Potentiometer,4,1.63,6.52
+JLCPCB PCBA,RFPA (MRIamp),IC / Semiconductor,AD8021ARZ-REEL,C652189,Low-Noise High-Speed Op-Amp SOIC-8,2,8.68,17.36
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,CC0805JRNPO9BN100,C107107,10 pF 50V C0G/NP0 Ceramic Cap 0805,20,0.0185,0.37
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,BD139-16,C1509139,NPN Medium-Power Transistor 80V 1.5A TO-225,10,0.258,2.58
+JLCPCB PCBA,RFPA (MRIamp),IC / Semiconductor,MC74HC02ADR2G,C7328,Quad 2-Input NOR Gate SOIC-14,4,0.17,0.68
+JLCPCB PCBA,RFPA (MRIamp),Transistor / Diode,BAT54XV2T5G-HXY,C52754537,Schottky Barrier Diode 30V SOD-523,20,0.031,0.62
+JLCPCB PCBA,RFPA (MRIamp),Capacitor,0805N680J501CT,C396765,68 pF 500V C0G/NP0 Ceramic Cap 0805,20,0.009,0.18
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,RTT12331JTP,C105006,330 Ohm 5% Thick Film Resistor 1210,15,0.0087,0.13
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,0805W8F6801T5E,C17772,6.8 kOhm 1% Thick Film Resistor 0805,2,0.005,0.01
+JLCPCB PCBA,RFPA (MRIamp),Connector / Terminal,640456-4,C86504,4-Pos 2.54mm MTA-100 Header,7,0.1657,1.16
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,MFR50SFTE52-200R,C1373637,200 Ohm 0.5W 1% Metal Film Axial Resistor,3,0.0233,0.07
+JLCPCB PCBA,RFPA (MRIamp),Resistor / Trimmer,FRC2512J220 TS,C2974113,22 Ohm 1W 5% Thick Film Resistor 2512,10,0.034,0.34
+JLCPCB PCBA,RFPA (MRIamp),IC / Semiconductor,AD822ARZ-REEL7,C9644,Dual FET-Input Rail-to-Rail Op-Amp SOIC-8,2,,0
+JLCPCB PCBA,All PCBs (JLCPCB Fab & Assembly),PCB Fabrication / Assembly / Tax,JLCPCB Order Balance,-,"PCB fabrication, PCBA assembly/setup fees, remaining boards/parts, shipping & taxes (balance to $1,588.00 post-tax total)",1,1510.43,1510.43
+DigiKey PO,T/R Switch,Transistor / Diode,1N4007,5245-1N4007CT-ND,1000V 1A Standard Diode DO-204AC,10,0.135,1.35
+DigiKey PO,System Interface,IC / Semiconductor,SN74AHCT1G125DBVR,296-4708-1-ND,Single Bus Buffer 3.3V-to-5V Level Shifter SOT-23-5,10,0.091,0.91
+DigiKey PO,T/R Switch,Connector / Terminal,132360,ACX1251-ND,50 Ohm SMA Male Terminator Load Plug,1,4.79,4.79
+DigiKey PO,System Interface,IC / Semiconductor,LP2950ACZ-5.0/NOPB,LP2950ACZ-5.0NS/NOPB-ND,5.00V 0.5% 100mA Linear LDO Regulator TO-92,1,1.31,1.31
+DigiKey PO,RFPA (MRIamp),Connector / Terminal,3-640440-4,A31082-ND,4-Pos 2.54mm MTA-100 IDC Female Receptacle,3,0.35,1.05
+DigiKey PO,RFPA (MRIamp),Connector / Terminal,3-640440-6,A31084-ND,6-Pos 2.54mm MTA-100 IDC Female Receptacle,1,0.57,0.57
+DigiKey PO,RFPA (MRIamp),Connector / Terminal,172100,ACX1118-ND,50 Ohm Type-N Straight Crimp Plug,1,8.02,8.02
+DigiKey PO,RFPA (MRIamp),Wire / Cable,3365/10,19-3365/10-DS-ND,10-Conductor 28AWG Flat Ribbon Cable (5 ft),5,0.646,3.23
+DigiKey PO,RFPA (MRIamp),Capacitor,KGM21BCG1H4R7CT,478-KGM21BCG1H4R7CT-ND,4.7 pF 50V C0G/NP0 Ceramic Cap 0805,1,0.25,0.25
+DigiKey PO,RFPA (MRIamp),Capacitor,CC1812JKNP0CBN152,311-4547-1-ND,1.5 nF 1kV C0G/NP0 Ceramic Cap 1812,2,1.48,2.96
+DigiKey PO,T/R Switch,Resistor / Trimmer,CRCW120610R0FKEAC,541-3981-1-ND,10 Ohm 1% 0.25W Thick Film Resistor 1206,10,0.053,0.53
+DigiKey PO,T/R Switch,Connector / Terminal,5227661-1,A32248-ND,50 Ohm Right-Angle PCB BNC Jack (TE),1,6.55,6.55
+DigiKey PO,T/R Switch,Capacitor,C1206C152JCGACTU,399-C1206C152JCGACTUCT-ND,1.5 nF 500V C0G/NP0 Ceramic Cap 1206,10,0.528,5.28
+DigiKey PO,T/R Switch,Capacitor,1111X103KP500X,4363-1111X103KP500XCT-ND,10 nF 50V X7R Non-Magnetic Cap 1111 (Passive Plus),10,3.273,32.73
+Additional / Direct Purchase,RFPA (MRIamp),Power MOSFET / LDMOS,ART1K6FHU,Direct / Dist,1.6 kW 50V Push-Pull RF Power LDMOS Transistor (SOT539AN),1,267.61,267.61
+Additional / Direct Purchase,OCRA1,IC / Semiconductor,AD5781BRUZ,84-AD5781BRUZ,"18-bit Precision DAC, TSSOP-20 (user ref: 18-bit ADC/DAC)",1,70.45,70.45
+Additional / Direct Purchase,T/R Switch,IC / Semiconductor,PHA-13LN+,139-PHA-13LN,Wideband Low-Noise Amplifier 1MHz-1GHz 0.9dB NF SOT-89-3,1,14.5,14.5
+Additional / Direct Purchase,General / Miscellaneous,Additional Order / Batch,Additional Purchase #1,-,Additional electronics / PCB / parts order ($135.26),1,135.26,135.26
+Additional / Direct Purchase,General / Miscellaneous,Additional Order / Batch,Additional Purchase #2,-,Additional electronics / parts order ($22.03),1,22.03,22.03
+TOTAL,ALL SUBSYSTEMS,ALL CATEGORIES,,,,,,2635.98
