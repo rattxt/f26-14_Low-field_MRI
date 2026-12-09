@@ -1,0 +1,7 @@
+Rings Redsign
+
+
+The ring redesign uses the .FCStd files from osi^2 team. Under 30cm Halbach magnet->src->magnet oreintation-> sketches 
+https://gitlab.com/osii/magnet/30cm-halbach-magnet/-/tree/main/src/magnet%20orientations/sketches?ref_type=heads
+
+The names of these sketches are slightly misleading. The file labeled Ring0 is actualy the sketch for ring 1. 
