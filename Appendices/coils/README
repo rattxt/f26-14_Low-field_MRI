@@ -1,8 +1,8 @@
 This section contains the CAD design files for the RF coil and gradient coils, and their combined bill of materials.
 
-The RF coil is the original OSII A41m head coil, found at https://gitlab.com/osii/rf-system/rf-coils/a4im-rf-head-coil.
+The RF coil is the original OSII A41m head coil, found at https://gitlab.com/osii/rf-system/rf-coils/a4im-rf-head-coil. The RF coil is assembled as detailed in the OSII repository.
 
 The gradient coils were adapted from the 32cm Gradient Insert 300µH A4IM found at: https://gitlab.com/osii/gradient-system/gradient-coils/30cm-gradient-insert-300-h-a4im
-The 3 coils were each split into 2 roughly equal parts perpendicular to its longitudinal axis, creating two shorter cylinders for easier 3D printing.
+The 3 coils were each split into 2 roughly equal parts perpendicular to its longitudinal axis, creating two shorter cylinders for easier 3D printing. The pairs of halves must be aligned and glued together with a PETG suitable glue.
 
 The BOM details the combined expenses for fabricating both the RF coil and all gradient coils.
