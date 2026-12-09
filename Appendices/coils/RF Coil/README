@@ -1,0 +1,15 @@
+RF Coil
+
+Currently achieved:
+
+The RF coil housing has been successfully 3D printed and assembled. The Litz wire has been
+wound around the housing, secured with super glue, and soldered to the
+connection board. The electrical continuity of the windings has been confirmed.
+
+Remaining work:
+- Attach the RF coil feet.
+- Assemble the tuning and matching PCBs 
+- Connect the connection board to the rest of the PCBs.
+- Tune the RF coil to the Larmor frequency of the magnet.
+- Match the coil impedance to 50 ohms.
+- Integrate and test the RF coil with the rest of the system.
