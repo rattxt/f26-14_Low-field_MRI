@@ -51,7 +51,8 @@ Above is the result of a RF Larmor frequency excitation pulse test on the SDRLab
 Using open-source test data, we ran through the image reconstruction code and confirmed we can pass ISMRMRD data through MRPro and produce an image and perform post-processing actions such as filtering.  We were unable to confirm receiving and using Rx data from the MRI. 
 
 ## Key Accomplishments
-* Sharply reduced the cost for a minimum-working low-field MRI. Our system costs around $6,300, whereas OSII's system costs $22,000.
+* Sharply reduced the cost for a minimum-working low-field MRI. Our estimated full system cost is around $6,700, whereas OSII's system costs $22,000.
+  * 69.55% reduction in system cost, of an already affordable low-field MRI system.
 * Design innovations upon the OSII design: ring redesign, MaRCpS control console + custom software
 * One MDF ring milled with the custom design, with polycarbonate holds printed & fitted.
 * Software pipeline: Working control system with SDRLab, image reconstruction code pipeline complete
