@@ -4,4 +4,10 @@ Rings Redsign
 The ring redesign uses the .FCStd files from osi^2 team. Under 30cm Halbach magnet->src->magnet oreintation-> sketches 
 https://gitlab.com/osii/magnet/30cm-halbach-magnet/-/tree/main/src/magnet%20orientations/sketches?ref_type=heads
 
-The names of these sketches are slightly misleading. The file labeled Ring0 is actualy the sketch for ring 1. 
+The names of these sketches are slightly misleading. The file labeled Ring0 is actualy the sketch for Ring1, and so on all the way to sketch Ring7 is for Ring8. 
+The sketch named ring8 will actualy be used for the FF, BF, FL, BL rings. 
+
+Once you have these sketches into freeCAD you can use the macro I have made called RingRedesignMacro to create the new pattern. Take this new pattern and paste it ontop of
+the ringtemplate provides by the osi^2 team. 
+
+
