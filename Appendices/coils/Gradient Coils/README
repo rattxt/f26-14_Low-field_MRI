@@ -1,0 +1,20 @@
+Gradient Coils
+
+Currently achieved:
+
+Each of the three gradient coil models has been split in half perpendicular
+to its longitudinal axis to accommodate the build volume of the available
+3D printer. An attempt was made to print one of the six halves, but the
+print failed and the resulting part is unusable.
+
+Remaining work:
+
+- Resolve 3D printing/manufacturing issues.
+- Print all six gradient coil halves.
+- Align and combine the pairs of halves.
+- Wind and secure the wire in the grooves of each gradient coil.
+- Assemble the three concentric gradient coils.
+- Print and install the mounting mechanism.
+- Secure the gradient insert to the back plate inside the magnet frame.
+- Connect to the gradient power amplifiers.
+- Test with the rest of the system.
